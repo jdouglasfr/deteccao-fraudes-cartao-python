@@ -73,7 +73,7 @@ Foi executada busca em grade com validação cruzada (`cv=3`) otimizando especif
 ```
 
 ### Como executar
-1. Abra o arquivo `deteccao-fraudes-cartao-python.ipynb` no **Google Colab** (ou Jupyter Notebook).
+1. Abra o arquivo `deteccao_fraudes_cartao_python.ipynb` no **Google Colab** (ou Jupyter Notebook).
 2. Execute todas as células em ordem (*Ambiente de execução → Executar tudo*).
 3. A base é carregada automaticamente via URL: `https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv`.
 
