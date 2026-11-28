@@ -68,7 +68,7 @@ Foi executada busca em grade com validação cruzada (`cv=3`) otimizando especif
 
 ```text
 .
-├── deteccao-fraudes-cartao-python.ipynb   # Notebook completo com código, tabelas e gráficos salvos
+├── deteccao_fraudes_cartao_python.ipynb   # Notebook completo com código, tabelas e gráficos salvos
 └── README.md                              # Documentação e análise dos resultados
 ```
 
